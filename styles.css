@@ -285,3 +285,7 @@ a { color: inherit; }
   .hero__particles { display: none; }
   .js [data-reveal] { opacity: 1; transform: none; }
 }
+
+/* kids ticket */
+.ticket--kids { margin-top: 1.4rem; }
+.credit--none svg { stroke: var(--muted); }
