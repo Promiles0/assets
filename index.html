@@ -64,6 +64,7 @@
           </form>
           <p class="gw-error" hidden>$(error)</p>
           <p class="connect__fine">Free · No sign-up · No personal details</p>
+          <button class="tickets-btn" type="button" data-open-tickets>Christmas tickets &amp; prices</button>
         </section>
       </div>
 
@@ -74,6 +75,7 @@
   <main>
     <!-- ============ EVENT ============ -->
     <section class="event" id="event" aria-labelledby="event-title">
+      <button class="tickets-close" type="button" data-close-tickets aria-label="Close">×</button>
       <div class="wrap">
         <p class="eyebrow" data-reveal>The Event</p>
         <h2 class="h2" id="event-title" data-reveal>Grotta Christmas Experience</h2>
@@ -88,12 +90,6 @@
               <span>Includes <strong>RWF 30,000</strong> wristband credit</span>
             </p>
           </div>
-          <div class="ticket__side">
-            <dl>
-              <div><dt>Dates</dt><dd>18 Dec 2026 – 10 Jan 2027</dd></div>
-              <div><dt>Hours</dt><dd>12:00 PM – 10:00 PM</dd></div>
-            </dl>
-          </div>
         </div>
 
         <div class="ticket ticket--kids" data-reveal>
@@ -105,35 +101,15 @@
               <span><strong>Non-consumable</strong> · no wristband credit</span>
             </p>
           </div>
-          <div class="ticket__side">
-            <dl>
-              <div><dt>Dates</dt><dd>18 Dec 2026 – 10 Jan 2027</dd></div>
-              <div><dt>Hours</dt><dd>12:00 PM – 10:00 PM</dd></div>
-            </dl>
-          </div>
         </div>
+
+        <p class="tickets-when" data-reveal>18 Dec 2026 – 10 Jan 2027 · 12:00 PM – 10:00 PM</p>
 
         <ul class="notes" data-reveal>
           <li><b>Resort guests</b> receive free entry. Complimentary entry does not include the RWF 30,000 wristband credit.</li>
           <li><b>Outside food and drinks</b> are not permitted.</li>
         </ul>
       </div>
-    </section>
-
-    <!-- ============ GALLERY ============ -->
-    <section class="gallery" aria-label="Christmas at Grotta">
-      <figure class="shot shot--wide" data-reveal>
-        <img src="assets/grotta-xmas-village-2400.webp" alt="Grotta Resort's Christmas Village lit at blue hour" width="2400" height="1350" loading="lazy" data-fallback>
-        <figcaption>Christmas Village</figcaption>
-      </figure>
-      <figure class="shot" data-reveal>
-        <img src="assets/grotta-xmas-pool-1200.webp" alt="The pool at Grotta Resort in the evening" width="1200" height="800" loading="lazy" data-fallback>
-        <figcaption>Evening at the pool</figcaption>
-      </figure>
-      <figure class="shot" data-reveal>
-        <img src="assets/DSC03988copy.JPG" alt="The firepit at Grotta Resort" width="1200" height="800" loading="lazy" data-fallback>
-        <figcaption>The firepit</figcaption>
-      </figure>
     </section>
   </main>
 
@@ -148,6 +124,15 @@
     Connect
   </a>
 
+  <script>
+  (function(){var b=document.body;
+    document.addEventListener("click",function(e){
+      if(e.target.closest("[data-open-tickets]")){b.classList.add("tickets-open");}
+      else if(e.target.closest("[data-close-tickets]")){b.classList.remove("tickets-open");}
+    });
+    document.addEventListener("keydown",function(e){if(e.key==="Escape")b.classList.remove("tickets-open");});
+  })();
+  </script>
   <script src="config.js"></script>
   <script src="app.js" defer></script>
 </body>
