@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#080805">
+  <!-- MikroTik shows this page after a successful login, then sends the guest on. -->
+  <meta http-equiv="refresh" content="4; url=$(link-redirect)">
+  <title>Connected · Grotta Resort</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="hero">
+    <div class="hero__veil" aria-hidden="true"></div>
+    <div class="hero__inner">
+      <div class="brand"><span class="brand__name">Grotta</span><span class="brand__sub">Resort · Musanze</span></div>
+      <div class="hero__grid">
+        <section class="connect r r1" data-state="success" aria-labelledby="t">
+          <div class="connect__icon" aria-hidden="true">
+            <svg viewBox="0 0 48 48"><path class="tick" d="M15 25l6.5 6.5L34 18"/></svg>
+          </div>
+          <h1 class="connect__title" id="t">You're connected.</h1>
+          <p class="connect__text">Welcome to Grotta. Enjoy your stay — and the season.</p>
+          <p class="status" role="status"><span class="status__dot"></span><span class="status__text">Online</span></p>
+          <a class="btn" href="$(link-redirect)" style="display:grid;place-items:center;text-decoration:none">Continue</a>
+          <p class="connect__fine">Grotta Christmas Experience · 18 Dec 2026 – 10 Jan 2027</p>
+        </section>
+      </div>
+    </div>
+  </header>
+</body>
+</html>

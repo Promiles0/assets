@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#080805">
+  <title>Grotta Resort · Guest Wi-Fi</title>
+  <link rel="preload" href="assets/fonts/cormorant-garamond-latin-300-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/jost-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+  <script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+
+  <!-- ============ HERO ============ -->
+  <header class="hero" id="top">
+    <div class="hero__media" aria-hidden="true">
+      <img src="assets/grotta-xmas-village-2400.webp" alt="" width="2400" height="1350" fetchpriority="high" data-fallback>
+    </div>
+    <div class="hero__veil" aria-hidden="true"></div>
+    <canvas class="hero__particles" aria-hidden="true"></canvas>
+    <svg class="lights" viewBox="0 0 1000 140" preserveAspectRatio="none" aria-hidden="true"></svg>
+
+    <div class="hero__inner">
+      <div class="brand">
+        <span class="brand__name">Grotta</span>
+        <span class="brand__sub">Resort · Musanze</span>
+      </div>
+
+      <div class="hero__grid">
+        <div class="hero__copy">
+          <p class="eyebrow r r1">Grotta Christmas Experience 2026/27</p>
+          <h1 class="title r r2">Christmas, <em>the Grotta Way.</em></h1>
+          <p class="lead r r3">Celebrate the magic of the season in an extraordinary setting.</p>
+          <p class="dates r r4"><span>18 December 2026</span><i></i><span>10 January 2027</span></p>
+        </div>
+
+        <!-- ============ WI-FI CONNECT ============ -->
+        <section class="connect r r5" id="connect" data-state="idle" aria-labelledby="connect-title">
+          <div class="connect__icon" aria-hidden="true">
+            <svg viewBox="0 0 48 48">
+              <path class="arc a3" d="M6 19a26 26 0 0 1 36 0"/>
+              <path class="arc a2" d="M12.5 25.5a17 17 0 0 1 23 0"/>
+              <path class="arc a1" d="M18.5 31.5a8.5 8.5 0 0 1 11 0"/>
+              <circle class="dot" cx="24" cy="37" r="2.6"/>
+              <path class="tick" d="M15 25l6.5 6.5L34 18"/>
+            </svg>
+          </div>
+          <h2 class="connect__title" id="connect-title">Your Grotta moment starts here.</h2>
+          <p class="connect__text">Connect to our complimentary Wi-Fi and enjoy your stay.</p>
+
+          <p class="status" role="status" aria-live="polite">
+            <span class="status__dot"></span><span class="status__text">Ready to connect</span>
+          </p>
+
+          <!-- MikroTik Hotspot replaces the $(…) values when this page is served by the router. -->
+          <form class="connect__form" method="get" action="$(link-login-only)">
+            <input type="hidden" name="dst" value="$(link-orig)">
+            <input type="hidden" name="username" value="T-$(mac-esc)">
+            <button class="btn" type="submit">
+              <span class="btn__label">Connect to Wi-Fi</span>
+              <span class="btn__spinner" aria-hidden="true"></span>
+            </button>
+          </form>
+          <p class="gw-error" hidden>$(error)</p>
+          <p class="connect__fine">Free · No sign-up · No personal details</p>
+        </section>
+      </div>
+
+      <a class="scroll-cue r r6" href="#event"><span>The season</span><i aria-hidden="true"></i></a>
+    </div>
+  </header>
+
+  <main>
+    <!-- ============ EVENT ============ -->
+    <section class="event" id="event" aria-labelledby="event-title">
+      <div class="wrap">
+        <p class="eyebrow" data-reveal>The Event</p>
+        <h2 class="h2" id="event-title" data-reveal>Grotta Christmas Experience</h2>
+        <div class="rule" data-reveal aria-hidden="true"><span>✦</span></div>
+
+        <div class="ticket" data-reveal>
+          <div class="ticket__main">
+            <p class="ticket__label">Entry</p>
+            <p class="price"><small>RWF</small>50,000</p>
+            <p class="credit">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="8" width="18" height="8" rx="4"/><circle cx="12" cy="12" r="1.6"/></svg>
+              <span>Includes <strong>RWF 30,000</strong> wristband credit</span>
+            </p>
+          </div>
+          <div class="ticket__side">
+            <dl>
+              <div><dt>Dates</dt><dd>18 Dec 2026 – 10 Jan 2027</dd></div>
+              <div><dt>Hours</dt><dd>12:00 PM – 10:00 PM</dd></div>
+            </dl>
+          </div>
+        </div>
+
+        <ul class="notes" data-reveal>
+          <li><b>Resort guests</b> receive free entry. Complimentary entry does not include the RWF 30,000 wristband credit.</li>
+          <li><b>Outside food and drinks</b> are not permitted.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ GALLERY ============ -->
+    <section class="gallery" aria-label="Christmas at Grotta">
+      <figure class="shot shot--wide" data-reveal>
+        <img src="assets/grotta-xmas-village-2400.webp" alt="Grotta Resort's Christmas Village lit at blue hour" width="2400" height="1350" loading="lazy" data-fallback>
+        <figcaption>Christmas Village</figcaption>
+      </figure>
+      <figure class="shot" data-reveal>
+        <img src="assets/grotta-xmas-pool-1200.webp" alt="The pool at Grotta Resort in the evening" width="1200" height="800" loading="lazy" data-fallback>
+        <figcaption>Evening at the pool</figcaption>
+      </figure>
+      <figure class="shot" data-reveal>
+        <img src="assets/DSC03988copy.JPG" alt="The firepit at Grotta Resort" width="1200" height="800" loading="lazy" data-fallback>
+        <figcaption>The firepit</figcaption>
+      </figure>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <span class="brand__name">Grotta</span>
+    <p>A World Beneath and Beyond</p>
+    <p class="footer__small">Musanze · Northern Rwanda · grottaresort.rw</p>
+  </footer>
+
+  <a class="fab" href="#connect" aria-label="Go to Wi-Fi connection">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9.5a13 13 0 0 1 18 0M6.5 13a8 8 0 0 1 11 0M10 16.5a3 3 0 0 1 4 0"/></svg>
+    Connect
+  </a>
+
+  <script src="config.js"></script>
+  <script src="app.js" defer></script>
+</body>
+</html>
