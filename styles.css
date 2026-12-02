@@ -289,3 +289,22 @@ a { color: inherit; }
 /* kids ticket */
 .ticket--kids { margin-top: 1.4rem; }
 .credit--none svg { stroke: var(--muted); }
+
+/* ---- single-screen landing: no scrolling, Wi-Fi connect only ---- */
+html, body { height: 100%; overflow: hidden; overscroll-behavior: none; }
+.hero { height: 100vh; height: 100dvh; min-height: 0; }
+.hero__inner { height: 100%; padding-bottom: max(1rem, env(safe-area-inset-bottom)); }
+.hero__grid { min-height: 0; padding-bottom: 0; }
+main, .footer, .fab, .scroll-cue { display: none !important; }
+@media (max-height: 760px) and (max-width: 767px) {
+  .brand { padding-top: .2rem; }
+  .hero__grid { gap: .9rem; padding-top: .6rem; }
+  .title { font-size: 2.3rem; }
+  .lead { font-size: 1rem; margin-top: .5rem; }
+  .dates { margin-top: .6rem; font-size: .62rem; }
+  .connect { padding: 1rem 1.1rem .9rem; }
+  .connect__icon { width: 42px; height: 42px; margin-bottom: .4rem; }
+  .connect__title { font-size: 1.4rem; }
+  .connect__text { display: none; }
+  .status { margin: .6rem 0; }
+}
